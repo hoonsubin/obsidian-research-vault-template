@@ -1,0 +1,20 @@
+{
+  "waypointFlag": "%% Waypoint %%",
+  "landmarkFlag": "%% Landmark %%",
+  "stopScanAtFolderNotes": false,
+  "showFolderNotes": false,
+  "showNonMarkdownFiles": true,
+  "foldersOnTop": true,
+  "debugLogging": false,
+  "useWikiLinks": true,
+  "useFrontMatterTitle": true,
+  "showEnclosingNote": false,
+  "folderNoteType": "INSIDE_FOLDER",
+  "folderNoteFilename": "index",
+  "ignorePaths": [
+    "_attachments",
+    "_templates"
+  ],
+  "useSpaces": false,
+  "numSpaces": 2
+}

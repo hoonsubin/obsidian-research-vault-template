@@ -1,0 +1,10 @@
+.trash/
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.DS_Store
+._*
+_attachments/**/*.pdf
+*.pdf
+*.epub
+Thumbs.db

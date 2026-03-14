@@ -1,0 +1,29 @@
+{
+  "database": "Zotero",
+  "noteImportFolder": "002_Literature Notes/",
+  "pdfExportImageDPI": 120,
+  "pdfExportImageFormat": "jpg",
+  "pdfExportImageQuality": 90,
+  "citeFormats": [
+    {
+      "name": "In-Text Citation",
+      "format": "formatted-citation",
+      "cslStyle": "chicago-author-date"
+    }
+  ],
+  "exportFormats": [
+    {
+      "name": "Literature Note",
+      "outputPathTemplate": "002_Literature Notes/{{citekey}}.md",
+      "imageOutputPathTemplate": "006_Assets/{{citekey}}/",
+      "imageBaseNameTemplate": "image",
+      "templatePath": "_templates/tpl-literature-note.md",
+      "cslStyle": "chicago-author-date"
+    }
+  ],
+  "citeSuggestTemplate": "[[{{citekey}}]]",
+  "openNoteAfterImport": false,
+  "whichNotesToOpenAfterImport": "first-imported-note",
+  "pdfExportImageOCR": true,
+  "pdfExportImageTesseractPath": "/opt/homebrew/bin/tesseract"
+}

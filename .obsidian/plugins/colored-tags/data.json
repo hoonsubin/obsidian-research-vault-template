@@ -1,0 +1,22 @@
+{
+  "palette": {
+    "seed": 0,
+    "selected": "adaptive-soft",
+    "custom": "e12729-f37324-f8cc1b-72b043-007f4e"
+  },
+  "mixColors": true,
+  "transition": true,
+  "accessibility": {
+    "highTextContrast": false
+  },
+  "knownTags": {
+    "daily-note": 3,
+    "guide": 2,
+    "literature-note": 4,
+    "topic": 5,
+    "topic/acap": 1,
+    "topic/innovation": 2
+  },
+  "tagColors": {},
+  "_version": 4
+}
