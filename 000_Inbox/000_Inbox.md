@@ -1,35 +1,36 @@
 ---
 title: Inbox
-tags:
+tags: [idea/]
 aliases:
+last-updated: 2026-04-21
 ---
+
 # 📥 Inbox
 
-The Inbox is the **only place where unprocessed thought is allowed to live**. Everything that enters the vault without a clear home lands here first — a half-formed observation during a seminar, a paper title you want to look up later, a sentence that struck you while reading, a connection you noticed but haven't had time to think through.
+Temporary holding area for captures that require a decision before routing.
 
-The Inbox is not a storage folder. It is a temporary holding area with one rule: **nothing stays here longer than a weekly review**. A note sitting in the Inbox is a promise to yourself that you will decide what it is and where it belongs.
+## What goes here
 
-## What belongs here
+- Captures where you're unsure what category they belong to
+- Items waiting for additional context (a missing source, clarity on relevance)
+- Fragments too unclear to file anywhere else yet
+## What does NOT go here
 
-- Raw captures from daily life that haven't been shaped into a proper note yet
-- Paper titles or links you want to add to Zotero but haven't yet
-- Fragments that might become a [[003_Permanent Notes|Permanent Note]] or an [[005_Ideas|Idea]] but need more thought
-- Anything time-sensitive that you need to act on before it can be filed
+- Ideas → go to notes that are tagged #idea/ or [[003_Ideas]]
+- Reference materials → go to 004_Reference directly
+- Literature → go to [[002_Literature Notes]] (from Zotero)
+- Permanent thoughts → go to [[004_Permanent Notes]]
+- Daily observations → go to [[001_Daily Notes]]
 
-## What does not belong here
+## Weekly review
 
-Do not dump fully-formed thoughts here out of laziness. If you know a note belongs in Literature Notes, Permanent Notes, or Ideas, put it there directly. The Inbox is for genuine uncertainty, not avoidance.
+Open this folder every Sunday. For each item:
+1. Do I now know where this belongs? → Move it
+2. Is this still worth keeping? → Keep it with a note on why
+3. Neither? → Delete it
+  
+**Target:** 0-3 items after weekly review
 
-## Processing the Inbox
-
-During your weekly review, go through every note here and make one of four decisions:
-
-1. **Promote** — shape it into a proper note and move it to the right folder
-2. **Link** — it's already captured elsewhere; add the link and delete the duplicate
-3. **Defer** — not enough to work with yet; add a date and leave it one more week
-4. **Delete** — it no longer seems relevant or useful
-
-An empty Inbox at the end of a weekly review is a sign of a healthy system.
 ---
 
 %% Begin Waypoint %%

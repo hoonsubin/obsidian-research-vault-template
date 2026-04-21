@@ -1,0 +1,19 @@
+{
+  "pathToPandoc": "/opt/homebrew/bin/pandoc",
+  "tooltipDelay": 400,
+  "zoteroGroups": [
+    {
+      "id": 1,
+      "name": "My Library",
+      "lastUpdate": 1776791892459
+    }
+  ],
+  "renderCitations": true,
+  "renderCitationsReadingMode": true,
+  "renderLinkCitations": true,
+  "pullFromZotero": false,
+  "enableCiteKeyCompletion": true,
+  "pathToBibliography": ".pandoc/library.bib",
+  "showCitekeyTooltips": true,
+  "hideLinks": true
+}

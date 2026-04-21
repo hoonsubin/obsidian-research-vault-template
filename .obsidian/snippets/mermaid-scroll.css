@@ -1,0 +1,28 @@
+/* Fit diagram to the screen width by default */
+.mermaid svg {
+  display: block;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Expand container width on hover */
+div:has(> .mermaid):hover {
+  width: auto !important;
+}
+
+/* Enable horizontal scrolling on the mermaid block */
+.mermaid:hover {
+  overflow-x: auto;
+  padding: 0;
+  margin: 0;
+  text-align: left;
+}
+
+/* Restore the diagram's natural width when hovering */
+/* .mermaid:hover svg {
+  display: block;
+  width: auto;
+  margin: 0;
+  padding: 0;
+} */

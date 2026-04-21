@@ -1,0 +1,52 @@
+# .pandoc/defaults.yaml
+# Pandoc defaults for exporting Obsidian research notes to LaTeX / PDF / DOCX.
+#
+# Usage (run from vault root):
+#   pandoc --defaults .pandoc/defaults.yaml input.md -o output.tex
+#   pandoc --defaults .pandoc/defaults.yaml input.md -o output.pdf
+#   pandoc --defaults .pandoc/defaults.yaml input.md -o output.docx
+#
+# Citation syntax in notes:  [@citekey]   ← pandoc processes this against library.bib
+# Wikilinks in notes:        [[note-name]] ← the Lua filter strips these to plain text
+#
+# SETUP REQUIRED:
+#   Configure Better BibTeX in Zotero to also export to:
+#   <vault-root>/.pandoc/library.bib  (keep updated: enabled)
+#   This keeps the bibliography vault-local and portable across machines.
+#   The auto-export at ~/research/library.bib remains your primary LaTeX source.
+
+# ── Bibliography ──────────────────────────────────────────────────────────────
+# Path is relative to where pandoc is invoked (vault root).
+# Update this if you configure BBT to export to the vault .pandoc/ directory.
+bibliography: .pandoc/library.bib
+# Fallback: if library.bib is not present, use the CSL JSON export:
+# bibliography: .pandoc/zotero-library-1.json
+
+# ── Citation style ────────────────────────────────────────────────────────────
+csl: .pandoc/apa.csl
+citeproc: true
+
+# ── Lua filters ───────────────────────────────────────────────────────────────
+# wikilinks.lua strips [[wikilinks]] to plain text so they don't break output.
+# Run BEFORE citeproc so [@citekey] citations are untouched.
+lua-filters:
+  - .pandoc/filters/wikilinks.lua
+
+# ── Markdown input extensions ─────────────────────────────────────────────────
+# Enable footnotes, pipe tables, and YAML metadata. These match Obsidian's dialect.
+from: markdown+footnotes+pipe_tables+yaml_metadata_block+definition_lists
+
+# ── Output defaults ───────────────────────────────────────────────────────────
+# These are sensible defaults; override per-invocation with -V or --template flags.
+variables:
+  linkcolor: blue
+  urlcolor: blue
+  geometry: margin=2.5cm
+  fontsize: 12pt
+
+# ── Metadata defaults ─────────────────────────────────────────────────────────
+# Override these in individual notes via YAML frontmatter, or on the command line.
+metadata:
+  lang: en-US
+  link-citations: true    # hyperlink in-text citations to the reference list
+  reference-section-title: References

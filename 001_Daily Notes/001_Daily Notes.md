@@ -2,6 +2,7 @@
 title: 📅 Daily Notes
 tags:
 aliases:
+last-updated: 2026-04-21
 ---
 # 📅 Daily Notes
 
@@ -20,7 +21,7 @@ The value of daily notes compounds slowly. A single day's note is worth very lit
 
 ## What does not belong here
 
-Daily notes are not the place for polished synthesis. If a thought is developed enough to stand on its own and be useful in two years without context, extract it into a [[003_Permanent Notes|Permanent Note]]. Daily notes are ephemeral scaffolding; permanent notes are the structure.
+Daily notes are not the place for polished synthesis. If a thought is developed enough to stand on its own and be useful in two years without context, extract it into a [[004_Permanent Notes|Permanent Note]]. Daily notes are ephemeral scaffolding; permanent notes are the structure.
 
 ## Linking convention
 
@@ -28,11 +29,35 @@ When you mention a paper, always link it: `[[zhang2023attention]]`. When you men
 
 ## File naming
 
-Notes are named `YYYY-MM-DD.md` and organised into yearly subfolders (`2025/`, `2026/`) automatically by the Periodic Notes plugin. Do not rename or reorganise these manually.
+Notes are named `YYYY-MM-DD.md` and organized into yearly subfolders (`2025/`, `2026/`) automatically by the Periodic Notes plugin. Do not rename or reorganize these manually.
+
+## Tasks
+
+Tasks will be defined within the daily notes. There aren't any complicated taxonomy involved. Just write what you want to do that day into bullet points, and check them when you finish.
+
+### Pending Tasks
+
+```dataview
+TASK
+FROM "001_Daily Notes"
+WHERE !completed AND text != "" AND !startswith(text, "task1")
+GROUP BY file.link
+SORT file.name DESC
+```
 
 ---
 
+
+```dataview
+CALENDAR file.ctime
+FROM "001_Daily Notes"
+```
+
+![[001_Daily Notes/_overview.base|_overview]]
+
+
 %% Begin Waypoint %%
-- [[2026-03-14|2026-03-14]]
+- [[_overview.base|_overview]]
+- [[2026-04-21|2026-04-21]]
 
 %% End Waypoint %%

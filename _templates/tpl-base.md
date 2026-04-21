@@ -1,12 +1,17 @@
+<%*
+const noteType = await tp.system.suggester(["Idea", "AI Artifact", "Other Note"], ["idea", "artifact", "other"], false, "What is the type of this note?")
+const title = await tp.system.prompt("What is the name of this note?");
+-%>
 ---
-title: <% tp.file.title %>
+title: <% title %>
 created: <% tp.file.creation_date() %>
-type:
+last-updated: <% tp.file.creation_date() %>
+type: <% noteType %>
 status:
 aliases: []
 tags:
 ---
 
-# <% tp.file.title %>
+# <% title %>
 
 > Add your content here

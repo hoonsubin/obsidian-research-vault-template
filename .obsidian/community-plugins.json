@@ -2,9 +2,7 @@
   "obsidian-style-settings",
   "obsidian-tagfolder",
   "pretty-properties",
-  "ink",
   "advanced-canvas",
-  "obsidian-advanced-slides",
   "table-editor-obsidian",
   "automatic-table-of-contents",
   "colored-tags",
@@ -25,5 +23,15 @@
   "various-complements",
   "waypoint",
   "obsidian-zotero-desktop-connector",
-  "github-link"
+  "github-link",
+  "quickadd",
+  "obsidian-meta-bind-plugin",
+  "vertical-timeline-list",
+  "mermaid-popup",
+  "obsidian-advanced-slides",
+  "pandoc-extended-markdown",
+  "editing-toolbar",
+  "obsidian-pandoc-reference-list",
+  "full-calendar-remastered",
+  "obsidian-spaced-repetition"
 ]

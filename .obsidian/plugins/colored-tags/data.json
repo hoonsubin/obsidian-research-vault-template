@@ -10,12 +10,25 @@
     "highTextContrast": false
   },
   "knownTags": {
+    "artifact": 15,
+    "concept": 14,
     "daily-note": 3,
+    "flashcards": 23,
+    "folder-note": 21,
     "guide": 2,
-    "literature-note": 4,
+    "idea": 6,
+    "ref": 22,
+    "reference": 24,
     "topic": 5,
-    "topic/acap": 1,
-    "topic/innovation": 2
+    "artifact/perplexity": 1,
+    "flashcards/concepts": 1,
+    "idea/emerging": 2,
+    "idea/question": 3,
+    "idea/questions": 4,
+    "ref/tool": 1,
+    "reference/workflows": 1,
+    "topic/innovation": 2,
+    "topic/iso-56002": 24
   },
   "tagColors": {},
   "_version": 4

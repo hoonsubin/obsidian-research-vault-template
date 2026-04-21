@@ -27,19 +27,19 @@
       "template": "_templates/tpl-literature-note.md"
     },
     {
-      "folder": "003_Permanent Notes",
-      "template": "_templates/tpl-permanent-note.md"
-    },
-    {
-      "folder": "004_Projects",
-      "template": "_templates/tpl-project-overview.md"
-    },
-    {
-      "folder": "005_Ideas",
+      "folder": "003_Ideas",
       "template": "_templates/tpl-idea.md"
     },
     {
-      "folder": "006_MOC",
+      "folder": "004_Permanent Notes",
+      "template": "_templates/tpl-permanent-note.md"
+    },
+    {
+      "folder": "007_Wiki",
+      "template": "_templates/tpl-concept.md"
+    },
+    {
+      "folder": "008_MOC",
       "template": "_templates/tpl-moc.md"
     }
   ],
@@ -55,8 +55,6 @@
   "enabled_templates_hotkeys": [
     ""
   ],
-  "startup_templates": [
-    "_templates/tpl-base.md"
-  ],
+  "startup_templates": [],
   "intellisense_render": 1
 }

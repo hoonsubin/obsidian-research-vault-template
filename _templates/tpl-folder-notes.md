@@ -6,7 +6,7 @@ aliases: []
 
 ## Folder Description
 
-> [!info] Remove This
+> [!faq]- Remove This
 > Add your folder description. Tell the reader what this is about.
 
 
