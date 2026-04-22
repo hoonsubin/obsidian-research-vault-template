@@ -2,9 +2,19 @@
 title: Literature Notes
 tags:
 aliases:
+last-updated: 2026-04-21
 ---
 
 # 📚 Literature Notes
+
+```meta-bind-button
+label: "📚 New Literature Note"
+id: btn-add-lit-note
+style: primary
+action:
+  type: command
+  command: "obsidian-zotero-desktop-connector:zdc-exp-Literature Note"
+```
 
 Literature Notes are the vault's **interface with Zotero**. Every paper you read and annotate in Zotero gets exactly one corresponding note here, named by its Better BibTeX citekey. The note is not a summary you write from memory — it is a structured import of your Zotero annotations, extended with your own synthesis in designated sections.
 
@@ -19,7 +29,7 @@ The citekey naming convention (`vaswani2017attention.md`, `zhang2023survey.md`) 
 
 ## What does not belong here
 
-Do not create literature notes by hand for papers you have not actually added to Zotero. If you want to reference a paper you haven't read yet, add it to Zotero first. Do not write long personal essays in a literature note — those belong in [[003 Permanent Notes|Permanent Notes]], linked back here as evidence.
+Do not create literature notes by hand for papers you have not actually added to Zotero. If you want to reference a paper you haven't read yet, add it to Zotero first. Do not write long personal essays in a literature note — those belong in [[004_Permanent Notes|Permanent Notes]], linked back here as evidence.
 
 ## The relationship between Literature Notes and Permanent Notes
 
@@ -40,8 +50,10 @@ Fill in the `project:` frontmatter field to associate a literature note with one
 
 ---
 
+![[002_Literature Notes/_overview.base|_overview]]
+
+
 %% Begin Waypoint %%
-- [[cohen1990|Absorptive capacity: a new perspective on learning and innovation]]
-- [[tidd2001|Innovation management in context: environment, organization and performance]]
+- [[_overview.base|_overview]]
 
 %% End Waypoint %%

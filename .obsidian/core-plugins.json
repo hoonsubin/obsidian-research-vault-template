@@ -18,7 +18,7 @@
   "editor-status": true,
   "bookmarks": true,
   "markdown-importer": true,
-  "zk-prefixer": true,
+  "zk-prefixer": false,
   "random-note": true,
   "outline": true,
   "word-count": true,
@@ -26,7 +26,7 @@
   "audio-recorder": true,
   "workspaces": false,
   "file-recovery": true,
-  "publish": true,
+  "publish": false,
   "sync": false,
   "bases": true,
   "webviewer": false

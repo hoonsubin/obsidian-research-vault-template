@@ -1,0 +1,20 @@
+views:
+  - type: cards
+    name: Table
+    filters:
+      and:
+        - file.inFolder("001_Daily Notes")
+        - file.name != "001_Daily Notes"
+        - file.name != "_overview.base"
+    groupBy:
+      property: projects-touched
+      direction: ASC
+    order:
+      - file.name
+      - created
+      - papers-read
+      - projects-touched
+      - week
+    sort:
+      - property: created
+        direction: DESC

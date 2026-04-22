@@ -1,0 +1,48 @@
+views:
+  - type: table
+    name: List
+    filters:
+      and:
+        - file.inFolder("002_Literature Notes")
+        - file.name != "002_Literature Notes"
+        - file.hasProperty("authors")
+    groupBy:
+      property: status
+      direction: ASC
+    order:
+      - file.name
+      - title
+      - year
+      - authors
+      - journal
+      - tags
+    sort:
+      - property: file.name
+        direction: DESC
+      - property: year
+        direction: DESC
+    columnSize:
+      file.name: 175
+      note.title: 447
+      note.year: 87
+    rowHeight: medium
+  - type: cards
+    name: Cards
+    filters:
+      and:
+        - file.inFolder("002_Literature Notes")
+        - file.name != "_overview.base"
+        - file.name != "002_Literature Notes"
+    groupBy:
+      property: status
+      direction: DESC
+    order:
+      - title
+      - authors
+      - status
+      - zotero
+      - year
+    sort:
+      - property: year
+        direction: ASC
+    cardSize: 310

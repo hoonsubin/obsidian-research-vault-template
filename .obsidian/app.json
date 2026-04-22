@@ -4,5 +4,7 @@
   "alwaysUpdateLinks": true,
   "showUnsupportedFiles": true,
   "trashOption": "local",
-  "uriCallbacks": true
+  "uriCallbacks": true,
+  "strictLineBreaks": true,
+  "readableLineLength": true
 }

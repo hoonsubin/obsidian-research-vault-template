@@ -1,5 +1,9 @@
 {
   "cssTheme": "Vauxhall",
   "translucency": true,
-  "nativeMenus": false
+  "nativeMenus": false,
+  "enabledCssSnippets": [
+    "supercharged-links-gen",
+    "mermaid-scroll"
+  ]
 }

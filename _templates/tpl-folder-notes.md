@@ -1,12 +1,16 @@
 ---
 title: <% tp.file.folder(false) %>
-tags:
+created: <% tp.file.creation_date() %>
+last-updated: <% tp.file.creation_date() %>
+type: folder-note
+status:
+tags: []
 aliases: []
 ---
 
 ## Folder Description
 
-> [!info] Remove This
+> [!faq]- Remove This
 > Add your folder description. Tell the reader what this is about.
 
 

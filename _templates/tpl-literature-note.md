@@ -8,11 +8,14 @@ journal: "{{publicationTitle}}"
 doi: "{{DOI}}"
 zotero: "{{desktopURI}}"
 status: unread
+projects: []
+last-updated: <% tp.file.creation_date() %>
 created: "{{importDate | format("YYYY-MM-DD")}}"
 aliases: []
 tags:
   - literature-note
-{% for t in tags %}  - "{{t.tag}}"
+  - flashcards/literature
+{% for t in tags %}  - "topic/{{t.tag | lower | replace(' ', '-')}}"
 {% endfor %}
 ---
 
@@ -27,9 +30,11 @@ tags:
 ---
 
 ## Summary
-{% persist "summary" %}{% if isFirstImport %}
 > [!faq]- FAQ
 > 3–5 sentences in your own words. Write this AFTER reading.
+
+
+{% persist "summary" %}{% if isFirstImport %}
 
 {% endif %}
 {% endpersist %}
@@ -37,9 +42,10 @@ tags:
 ---
 
 ## Key Contributions
-{% persist "contributions" %}{% if isFirstImport %}
 > [!faq]- FAQ
 > What does this paper add that did not exist before?
+
+{% persist "contributions" %}{% if isFirstImport %}
 
 {% endif %}
 {% endpersist %}
@@ -47,9 +53,10 @@ tags:
 ---
 
 ## Methodology
-{% persist "methodology" %}{% if isFirstImport %}
 > [!faq]- FAQ
 > How was the work done? What assumptions are baked in?
+
+{% persist "methodology" %}{% if isFirstImport %}
 
 {% endif %}
 {% endpersist %}
@@ -57,9 +64,10 @@ tags:
 ---
 
 ## Findings
-{% persist "findings" %}{% if isFirstImport %}
 > [!faq]- FAQ
 > Main results. Be specific — numbers and comparisons matter.
+
+{% persist "findings" %}{% if isFirstImport %}
 
 {% endif %}
 {% endpersist %}
@@ -67,9 +75,10 @@ tags:
 ---
 
 ## Limitations & Critiques
-{% persist "limitations" %}{% if isFirstImport %}
 > [!faq]- FAQ
 > What did the authors not address? What would you push back on?
+
+{% persist "limitations" %}{% if isFirstImport %}
 
 {% endif %}
 {% endpersist %}
@@ -77,9 +86,10 @@ tags:
 ---
 
 ## Connections
-{% persist "connections" %}{% if isFirstImport %}
 > [!faq]- FAQ
 > Link to related literature notes, permanent notes, MOCs, or ideas.
+
+{% persist "connections" %}{% if isFirstImport %}
 
 {% endif %}
 {% endpersist %}
@@ -87,10 +97,32 @@ tags:
 ---
 
 ## Questions & Follow-Ups
-{% persist "questions" %}{% if isFirstImport %}
 > [!faq]- FAQ
-> Things to chase down, or open questions this paper raised.
+> Things to chase down, or open questions this paper raised. Use the tagged paragraph for ideas and questions that should be captured later.
 
+{% persist "follow-ups" %}{% if isFirstImport %}
+
+{% endif %}
+{% endpersist %}
+
+---
+
+## Flashcards
+
+> [!tip]- How to add flashcards
+> Add 1-3 flashcards for key findings, methodology, or limitations to review later.
+> Format: `Q: question :: A: answer`
+> These will appear in your weekly spaced repetition review.
+
+Q: What is the main finding of {{title}}? :: A: [The core result or contribution]
+
+Q: What methodology did the authors use? :: A: [Key approach or technique]
+
+Q: What is the main limitation of this work? :: A: [Gap or weakness you noticed]
+
+{% persist "questions" %}{% if isFirstImport %}
+- #idea/emerging 
+- #idea/questions
 {% endif %}
 {% endpersist %}
 
