@@ -5,7 +5,7 @@ aliases:
   - TDM
   - Total Design Methodology
 created: 2026-03-23
-last-updated: 2026-03-24
+last-updated: 2026-04-22
 status: stub
 first-encountered: ""
 related-concepts: []
@@ -51,7 +51,7 @@ Distinguishing features:
 > [!faq]- FAQ
 > Different authors often define the same term differently. Note whose definition is dominant, whose is contested, and how usage has shifted over time. Link directly to the citekey: [[cohen1990]].
 
-Across the literature, Total Design is primarily used as a **reference framework to structure, compare, and teach integrated product development and innovation processes**, often linked to broader themes of digital innovation and [[concept-knowledge-management|Knowledge Management]].
+Across the literature, Total Design is primarily used as a **reference framework to structure, compare, and teach integrated product development and innovation processes**, often linked to broader themes of digital innovation and knowledge management.
 
 
 ---

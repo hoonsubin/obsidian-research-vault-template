@@ -4,7 +4,7 @@
       "enabled": true
     },
     "dedupe-yaml-array-values": {
-      "enabled": false,
+      "enabled": true,
       "dedupe-alias-key": true,
       "dedupe-tag-key": true,
       "dedupe-array-keys": true,
@@ -19,7 +19,7 @@
       "force-yaml-escape-keys": ""
     },
     "format-tags-in-yaml": {
-      "enabled": false
+      "enabled": true
     },
     "format-yaml-array": {
       "enabled": false,
@@ -35,7 +35,7 @@
       "text-to-insert": "aliases: \ntags: "
     },
     "move-tags-to-yaml": {
-      "enabled": true,
+      "enabled": false,
       "how-to-handle-existing-tags": "Nothing",
       "tags-to-ignore": ""
     },
@@ -61,7 +61,7 @@
       "enabled": true,
       "date-created": false,
       "date-created-key": "created",
-      "date-created-source-of-truth": "file system",
+      "date-created-source-of-truth": "frontmatter",
       "date-modified": true,
       "date-modified-key": "last-updated",
       "date-modified-source-of-truth": "file system",

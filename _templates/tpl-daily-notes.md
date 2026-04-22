@@ -15,6 +15,10 @@ ideas-touched:
 
 # <% tp.file.title %>
 
+<% tp.web.daily_quote() %>
+
+---
+
 ```meta-bind-button
 label: "📚 New Literature"
 id: btn-add-lit-note
@@ -32,7 +36,7 @@ style: primary
 action:
   type: templaterCreateNote
   templateFile: "_templates/tpl-permanent-note.md"
-  folderPath: "003_Permanent Notes"
+  folderPath: "004_Permanent Notes"
 ```
 ```meta-bind-button
 label: "💡 New Idea"
@@ -41,7 +45,7 @@ hidden: true
 style: primary
 action:
   type: templaterCreateNote
-  folderPath: "005_Ideas"
+  folderPath: "003_Ideas"
   templateFile: "_templates/tpl-idea.md"
 ```
 ```meta-bind-button
@@ -52,7 +56,7 @@ style: primary
 action:
   type: templaterCreateNote
   templateFile: "_templates/tpl-moc.md"
-  folderPath: "006_MOC"
+  folderPath: "008_MOC"
 ```
 ```meta-bind-button
 label: "📖 New Wiki"
@@ -64,10 +68,18 @@ action:
   templateFile: "_templates/tpl-concept.md"
   folderPath: "007_Wiki"
 ```
+```meta-bind-button
+label: "🚀 New Project"
+id: btn-add-project
+hidden: true
+style: primary
+action:
+  type: templaterCreateNote
+  templateFile: "_templates/tpl-project-overview.md"
+  folderPath: "006_Projects"
+```
 
-<% tp.web.daily_quote() %>
-
-`BUTTON[btn-add-lit-note]` | `BUTTON[btn-add-perma-note]` | `BUTTON[btn-add-idea-note]` | `BUTTON[btn-add-moc]` | `BUTTON[btn-add-wiki-note]`
+`BUTTON[btn-add-lit-note]` | `BUTTON[btn-add-perma-note]` | `BUTTON[btn-add-idea-note]` | `BUTTON[btn-add-moc]` | `BUTTON[btn-add-wiki-note]` | `BUTTON[btn-add-project]`
 
 ---
 
@@ -80,7 +92,7 @@ action:
 
 ```dataview
 TABLE WITHOUT ID "[[" + file.name + "]]" AS "Project", status, deadline
-FROM "004_Projects"
+FROM "006_Projects"
 WHERE type = "project" AND status = "active"
 SORT last-updated DESC
 ```
@@ -99,7 +111,7 @@ LIMIT 7
 
 ## What are my plans for today?
 
-- [ ] task1
+- [ ] 
 
 ---
 
@@ -115,7 +127,7 @@ LIMIT 7
 
 - #idea/emerging 
 
-- #idea/question 
+- #idea/questions
 
 ## 🧩 New Terms
 
@@ -125,29 +137,9 @@ LIMIT 7
 ## 📚 Resources Found
 
 > [!faq]- FAQ
-> Any useful resources you found today that should be noted here so there's a historical reference.
-
+> Any useful resources you found today that should be noted here for historical reference.
 
 ## 🗒️ Scratchpad
 
 > [!faq]- FAQ
 > Mermaid sketches, rough outlines, half-baked logic — anything visual or structural that doesn't fit the sections above.
-
-```mermaid
-mindmap
-        root((mindmap))
-          Origins
-            Long history
-            Popularisation
-              British popular psychology author Tony Buzan
-          Research
-            On effectiveness<br/>and features
-            On Automatic creation
-              Uses
-                  Creative techniques
-                  Strategic planning
-                  Argument mapping
-          Tools
-            Pen and paper
-            Mermaid
-```

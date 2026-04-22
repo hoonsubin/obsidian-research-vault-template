@@ -97,7 +97,7 @@ SORT year ASC
 
 ```dataview
 LIST
-FROM "003_Permanent Notes"
+FROM "004_Permanent Notes"
 WHERE contains(file.outlinks, this.file.link)
 ```
 

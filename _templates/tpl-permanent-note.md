@@ -47,7 +47,7 @@ This permanent note was synthesized from a maturing idea that accumulated eviden
 > Link the idea note this came from. This shows the journey from initial observation 
 > to synthesized claim. If synthesized from multiple ideas, link them all.
 
-**Originating idea:** [[005_Ideas/idea-slug]]
+**Originating idea:** [[003_Ideas/idea-slug]]
 
 ---
 
@@ -135,8 +135,8 @@ Projects, MOCs, sections of writing, or arguments that draw on this claim.
 > As this claim gets cited in projects or papers, record it here.
 > High adoption is a signal that it's foundational thinking.
 
-- [[004_Projects/project-slug]] — [what aspect of the project relies on this]
-- [[006_MOC/MOC - Topic]] — [context in which this appears]
+- [[006_Projects/project-slug]] — [what aspect of the project relies on this]
+- [[008_MOC/MOC - Topic]] — [context in which this appears]
 
 ---
 

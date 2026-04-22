@@ -1,6 +1,10 @@
 ---
 title: <% tp.file.folder(false) %>
-tags:
+created: <% tp.file.creation_date() %>
+last-updated: <% tp.file.creation_date() %>
+type: folder-note
+status:
+tags: []
 aliases: []
 ---
 

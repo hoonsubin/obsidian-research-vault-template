@@ -122,7 +122,7 @@ Q: What is the main limitation of this work? :: A: [Gap or weakness you noticed]
 
 {% persist "questions" %}{% if isFirstImport %}
 - #idea/emerging 
-- #idea/question 
+- #idea/questions
 {% endif %}
 {% endpersist %}
 

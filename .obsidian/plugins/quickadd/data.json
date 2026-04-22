@@ -48,7 +48,7 @@
       "folder": {
         "enabled": true,
         "folders": [
-          "005_Ideas"
+          "003_Ideas"
         ],
         "chooseWhenCreatingNote": false,
         "createInSameFolderAsActiveFile": false
@@ -83,7 +83,7 @@
       "folder": {
         "enabled": true,
         "folders": [
-          "003_Permanent Notes"
+          "004_Permanent Notes"
         ],
         "chooseWhenCreatingNote": false,
         "createInSameFolderAsActiveFile": false
@@ -118,7 +118,7 @@
       "folder": {
         "enabled": true,
         "folders": [
-          "006_MOC"
+          "008_MOC"
         ],
         "chooseWhenCreatingNote": false,
         "createInSameFolderAsActiveFile": false

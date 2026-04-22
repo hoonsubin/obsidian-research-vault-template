@@ -4,7 +4,7 @@
 //
 // ENGINE: Templater plugin
 // Trigger: Cmd/Ctrl+P → "Templater: Open Insert Template Modal"
-// Save as: 006 MOCs/MOC - [Topic Name].md
+// Save as: 008_MOC/MOC - [Topic Name].md
 //
 // Create a MOC when a topic has accumulated ≥5 literature notes or ≥2 permanent
 // notes and navigating it by memory alone is becoming difficult.
@@ -80,7 +80,7 @@ SORT year DESC
 ### Permanent Notes
 ```dataview
 LIST
-FROM "003_Permanent Notes"
+FROM "004_Permanent Notes"
 WHERE contains(tags, "topic/<% topic.toLowerCase().replace(/\s+/g, "-") %>")
 SORT file.mtime DESC
 ```
@@ -88,14 +88,14 @@ SORT file.mtime DESC
 ### Active Projects Drawing on This
 ```dataview
 LIST
-FROM "004_Projects"
+FROM "006_Projects"
 WHERE contains(tags, "topic/<% topic.toLowerCase().replace(/\s+/g, "-") %>")
 ```
 
 ### Ideas in This Area
 ```dataview
 TABLE status, confidence
-FROM "005_Ideas"
+FROM "003_Ideas"
 WHERE contains(tags, "topic/<% topic.toLowerCase().replace(/\s+/g, "-") %>")
 SORT status ASC
 ```

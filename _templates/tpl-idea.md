@@ -127,7 +127,7 @@ If this became a project, what would the central question be?
 
 - **seed** — Just promoted; still forming. Light on evidence. Open questions are primary.
 - **growing** — Has supporting literature (3+ papers). Observation is clearer. Reading agenda emerging.
-- **project-ready** — Clear research question, body of evidence, capacity to pursue. Ready for `004_Projects/`.
+- **project-ready** — Clear research question, body of evidence, capacity to pursue. Ready for `006_Projects/`.
 - **abandoned** — No longer viable or interesting. Keep as record; don't delete.
 
 ---
